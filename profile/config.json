@@ -1,0 +1,67 @@
+{
+  "username": "codebyghiats",
+  "name": "Ghiats",
+  "role": "Full-Stack Developer in Progress",
+  "location": "",
+  "about": [
+    [
+      "Building a marketplace for local shops",
+      "Jul 29"
+    ],
+    [
+      "Tracking personal expenses with KantongKu",
+      "Jul 25"
+    ],
+    [
+      "Organizing school events with Laravel",
+      "Feb 26"
+    ],
+    [
+      "Building a desktop calculator in C#",
+      "Jan 30"
+    ]
+  ],
+  "learning": "Learning Laravel and Node.js",
+  "stack": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "TypeScript",
+    "PHP",
+    "Laravel",
+    "Node.js",
+    "MySQL"
+  ],
+  "projects": [
+    [
+      "KantongKu",
+      "Track spending and sort expenses.",
+      "TypeScript",
+      "Finance / Android"
+    ],
+    [
+      "PasarWarga",
+      "Find shops in your neighborhood.",
+      "JavaScript",
+      "Local / Marketplace"
+    ],
+    [
+      "event-organizer-calendar",
+      "Plan school events in one place.",
+      "Blade",
+      "Laravel / Calendar"
+    ],
+    [
+      "CalculatorVerse1_CSharp",
+      "A desktop calculator for Windows.",
+      "C#",
+      "WinForms / Desktop"
+    ]
+  ],
+  "links": {
+    "Instagram": "https://instagram.com/ghiatsajalah",
+    "GitHub": "https://github.com/codebyghiats",
+    "LinkedIn": "https://linkedin.com/in/ghiats-abdurahman-rasyid-86a445364",
+    "Email": "mailto:ghiatsabdurahman@gmail.com"
+  }
+}

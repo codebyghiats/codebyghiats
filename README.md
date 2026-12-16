@@ -1,55 +1,19 @@
-![Header](./github-header-banner.png) 
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img width="100%" alt="Ghiats - Full-Stack Developer in Progress" src="profile/cards/header-light.svg"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img width="100%" alt="Project history in 2026" src="profile/cards/about-light.svg"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img width="100%" alt="HTML, CSS, JavaScript, TypeScript, PHP, Laravel, Node.js, MySQL" src="profile/cards/stack-light.svg"></picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" alt="Sample data" src="profile/cards/stats-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt="Sample data" src="profile/cards/languages-light.svg"></picture>
 
-- 🌱 I’m currently Learning: Laravel & Node.js to strengthen my full-stack skills  
-- 👯 I’m looking to collaborate on: Frontend projects with stunning UI/UX  
-- 🤔 I’m looking for help with: Advanced backend integration for frontend-heavy apps  
-- 💬 Ask me about: HTML, CSS, JavaScript, PHP, MySQL, C#, C++
-- ⚡ Fun fact: I love turning complex ideas into clean, beautiful user interfaces ✨ 
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" alt="Contribution calendar and longest streak (sample data)" src="profile/cards/streak-light.svg"></picture>
 
-## 💻 Tech Stack:
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img width="100%" alt="Selected projects" src="profile/cards/projects-light.svg"></picture>
 
-[![My Skills](https://skillicons.dev/icons?i=cs,cpp,html,css,js,php,laravel&theme=light)](https://skillicons.dev)
+<a href="https://github.com/codebyghiats/KantongKu"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-0-dark.svg"><img width="49%" alt="KantongKu - Track spending and sort expenses." src="profile/cards/project-0-light.svg"></picture></a> <a href="https://github.com/codebyghiats/PasarWarga"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img width="49%" alt="PasarWarga - Find shops in your neighborhood." src="profile/cards/project-1-light.svg"></picture></a>
 
-## 🌐 Socials:
+<a href="https://github.com/codebyghiats/event-organizer-calendar"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img width="49%" alt="event-organizer-calendar - Plan school events in one place." src="profile/cards/project-2-light.svg"></picture></a> <a href="https://github.com/codebyghiats/CalculatorVerse1_CSharp"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img width="49%" alt="CalculatorVerse1_CSharp - A desktop calculator for Windows." src="profile/cards/project-3-light.svg"></picture></a>
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ghiatsajalah) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ghiats-abdurahman-rasyid-86a445364) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ghiatsabdurahman@gmail.com)
+<a href="https://instagram.com/ghiatsajalah"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-0-dark.svg"><img width="23%" alt="Instagram" src="profile/cards/link-0-light.svg"></picture></a> <a href="https://github.com/codebyghiats"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img width="23%" alt="GitHub" src="profile/cards/link-1-light.svg"></picture></a> <a href="https://linkedin.com/in/ghiats-abdurahman-rasyid-86a445364"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img width="23%" alt="LinkedIn" src="profile/cards/link-2-light.svg"></picture></a> <a href="mailto:ghiatsabdurahman@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img width="23%" alt="Email" src="profile/cards/link-3-light.svg"></picture></a>
 
-## 📊 GitHub Stats:
-
-![CodeByGhiats GitHub stats](https://github-readme-stats.vercel.app/api?username=CodeByGhiats&show_icons=true&hide=contribs&theme=dark)
-
-
-<!-- # 💫 About Me:
-- 🌱 I’m currently learning: Laravel & Node.js to strengthen my full-stack skills  <br>- 👯 I’m looking to collaborate on: Frontend projects with stunning UI/UX  <br>- 🤔 I’m looking for help with: Advanced backend integration for frontend-heavy apps  <br>- 💬 Ask me about: HTML, CSS, JavaScript, PHP, MySQL, C#, C++<br>- ⚡ Fun fact: I love turning complex ideas into clean, beautiful user interfaces ✨  -->
-
-
-<!-- ## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ghiatsajalah) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Ghiats Abdurahman Rasyid  ) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ghiatsabdurahman@gmail.com) 
-
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=codebyghiats&theme=blue_navy&hide_border=false&include_all_commits=true&count_private=false)<br/> -->
-![](https://nirzak-streak-stats.vercel.app/?user=codebyghiats&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=codebyghiats&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=codebyghiats&theme=dark&no-frame=true&no-bg=true&margin-w=5)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=codebyghiats&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://visitcount.itsvg.in/api?id=codebyghiats&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/codebyghiats/codebyghiats/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/codebyghiats/codebyghiats/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/codebyghiats/codebyghiats/output/pacman-contribution-graph.svg">
-</picture>
-
-###
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img width="100%" alt="git push origin main - Everything up-to-date" src="profile/cards/footer-light.svg"></picture>
