@@ -4,9 +4,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img width="100%" alt="HTML, CSS, JavaScript, TypeScript, PHP, Laravel, Node.js, MySQL" src="profile/cards/stack-light.svg"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" alt="Sample data" src="profile/cards/stats-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt="Sample data" src="profile/cards/languages-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" alt="34 Commits, 1 PRs, 0 Issues, 16 Stars, 20 Repos" src="profile/cards/stats-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt="Language share by code size" src="profile/cards/languages-light.svg"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" alt="Contribution calendar and longest streak (sample data)" src="profile/cards/streak-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" alt="Contribution calendar and longest streak" src="profile/cards/streak-light.svg"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img width="100%" alt="Selected projects" src="profile/cards/projects-light.svg"></picture>
 
